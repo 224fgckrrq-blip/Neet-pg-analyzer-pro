@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>NEET PG Analyzer Pro</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<div class="bg"></div>
+
+<header class="hero">
+<h1>PYQ TREND STUDIO PRO</h1>
+<p>Advanced Subject Wise NEET PG PYQ Analyzer</p>
+</header>
+
+<div class="layout">
+
+<aside class="sidebar">
+
+<div class="glass">
+<h2>Add PYQ</h2>
+
+<select id="subject"></select>
+
+<select id="exam">
+<option>NEET PG OLD (2011–2018)</option>
+<option>NEW NEET PG PATTERN</option>
+</select>
+
+<select id="year">
+<option>2011–2018</option>
+<option>2018</option>
+<option>2019</option>
+<option>2020</option>
+<option>2021</option>
+<option>2022</option>
+<option>2023</option>
+<option>2024</option>
+<option>2025</option>
+</select>
+
+<input id="system" placeholder="System / Chapter">
+<input id="topic" placeholder="Topic">
+<textarea id="question" placeholder="Type question"></textarea>
+
+<button onclick="addQuestion()">Add Question</button>
+<button onclick="downloadSubjectJSON()">Export Subject JSON</button>
+<button onclick="generatePDF()">Generate Subject PDF</button>
+<button onclick="resetSubject()">Reset Subject Data</button>
+
+</div>
+
+<div class="glass">
+<h2>Quick Stats</h2>
+<div id="stats"></div>
+</div>
+
+</aside>
+
+<main class="content">
+
+<div class="tabs" id="tabs"></div>
+
+<div class="subject-banner" id="subjectBanner"></div>
+
+<div class="charts">
+
+<div class="chart-box">
+<h3>Year Wise Trend</h3>
+<canvas id="yearChart"></canvas>
+</div>
+
+<div class="chart-box">
+<h3>Topic Distribution</h3>
+<canvas id="topicChart"></canvas>
+</div>
+
+</div>
+
+<div class="glass">
+<h2>Most Asked Topics</h2>
+<div id="ranking"></div>
+</div>
+
+<div id="display"></div>
+
+</main>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
